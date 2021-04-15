@@ -2,28 +2,21 @@
 
 ### Fontys Internal Post
 * [Home](https://github.com/FIPost/docs/wiki/Home)
+* [Account & Organisations](https://github.com/FIPost/docs/wiki/accounts)
 * [Getting Started](https://github.com/FIPost/docs/wiki/wiki/Getting-Started)
 
 ### Technical Documentation
-* [Deployment Instructions](https://github.com/FIPost/docs/wiki/wiki/Deploying-DeX)
-* [Software Architecture Document](https://github.com/FIPost/docs/wiki/wiki/Software-Architecture-Document)
-* [Search Controller Specification](https://github.com/FIPost/docs/wiki/wiki/Search-specification)
-* [Service information](https://github.com/FIPost/docs/wiki/wiki/Service-information)
-* [Role Permissions](https://github.com/FIPost/docs/wiki/wiki/Permissions)
+* [Software Architecture](https://github.com/FIPost/docs/wiki/wiki/Software-Architecture)
+  * [Package Service](https://github.com/FIPost/docs/wiki/Package-Service)
+  * [Location Service](https://github.com/FIPost/docs/wiki/Location-Service)
+  * [API Gateway](https://github.com/FIPost/docs/wiki/API-Gateway)
+* [ Databases & Migration](https://github.com/FIPost/docs/wiki/Databases-&-Migration)
+* [Role Permissions](https://github.com/FIPost/docs/wiki/Role-Permissions)
 
 ### Infrastructure
-* [Introduction](https://github.com/FIPost/docs/wiki/wiki/Explanation)
+* [Introduction](https://github.com/FIPost/docs/wiki/wiki/Infra-Introduction)
 * [Fontys Virtual Machine](https://github.com/FIPost/docs/wiki/Fontys-Virtual-Machine)
 * [Kubernetes Deployment](https://github.com/FIPost/docs/wiki/Kubernetes-Deployment)
-* [Migration](https://github.com/FIPost/docs/wiki/wiki/Migration)
-
-
-### Tools
-* [Postman guide](https://github.com/FIPost/docs/wiki/wiki/Postman-guide)
-
-### Research
-* [Gitlab & Github Source](https://github.com/FIPost/docs/wiki/wiki/Research-GitHub-and-GitLab)
 
 ### Contributions
-* [How to Wiki](https://github.com/FIPost/docs/wiki/wiki/How-to-Wiki)
 * [Coding Guidelines](https://github.com/FIPost/docs/wiki/wiki/Coding-guidelines)
