@@ -2,7 +2,6 @@
 
 ### Fontys Internal Post
 * [Home](https://github.com/FIPost/docs/wiki/Home)
-* [What is Fontys Internal Post](https://github.com/FIPost/docs/wiki/wiki/General-Description)
 * [Getting Started](https://github.com/FIPost/docs/wiki/wiki/Getting-Started)
 
 ### Technical Documentation
