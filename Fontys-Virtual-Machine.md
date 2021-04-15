@@ -1,4 +1,4 @@
-For deployment we use a virtual machine on Fontys Netlab. This e
+For deployment we use a virtual machine on Fontys Netlab.
 To access this environment you need a VPN. 
 \
 \
