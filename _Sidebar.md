@@ -15,10 +15,10 @@
 ### Infrastructure
 * [Introduction](https://github.com/FIPost/docs/wiki/wiki/Explanation)
 * [Fontys Virtual Machine](https://github.com/FIPost/docs/wiki/wiki/Explanation)
-* [Kubernetes Deployent](https://github.com/FIPost/docs/wiki/wiki/Explanation)
+* [Kubernetes Deployment](https://github.com/FIPost/docs/wiki/Kubernetes-Deployment)
 * [Migration](https://github.com/FIPost/docs/wiki/wiki/Migration)
 
-https://github.com/FIPost/docs/wiki/Kubernetes-Deployment
+
 ### Tools
 * [Postman guide](https://github.com/FIPost/docs/wiki/wiki/Postman-guide)
 
