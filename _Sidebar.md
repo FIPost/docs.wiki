@@ -1,7 +1,7 @@
 ![logo-full](https://github.com/FIPost/docs/blob/master/assets/logo-name.png)
 
 ### Fontys Internal Post
-* [Home](https://github.com/FIPost/docs/wiki/wiki)
+* [Home](https://github.com/FIPost/docs/wiki/Home)
 * [What is Fontys Internal Post](https://github.com/FIPost/docs/wiki/wiki/General-Description)
 * [Getting Started](https://github.com/FIPost/docs/wiki/wiki/Getting-Started)
 
