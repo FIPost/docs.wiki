@@ -1,5 +1,3 @@
-# Deployment Instructions
-- Only for FHICT students
 
 \
 For deployment we use a virtual machine on Fontys Netlab.
