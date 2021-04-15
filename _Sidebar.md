@@ -14,7 +14,7 @@
 
 ### Infrastructure
 * [Introduction](https://github.com/FIPost/docs/wiki/wiki/Explanation)
-* [Fontys Virtual Machine](https://github.com/FIPost/docs/wiki/wiki/Explanation)
+* [Fontys Virtual Machine](https://github.com/FIPost/docs/wiki/Fontys-Virtual-Machine)
 * [Kubernetes Deployment](https://github.com/FIPost/docs/wiki/Kubernetes-Deployment)
 * [Migration](https://github.com/FIPost/docs/wiki/wiki/Migration)
 
