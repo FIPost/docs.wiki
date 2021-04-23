@@ -3,15 +3,13 @@ For consistency the process of creating new microservices is streamlined in this
 
 ### Table of Contents
 - [Github Repo](#github-repo)
-  * [License](#license)
-  * [README](#readme)
-  * [Gitignore](#gitignore)
-  * [Pull repo](#pull-repo)
+- [Pull repo](#pull-repo)
 - [Choose port](#choose-port)
 - [Docker](#docker)
 - [Use new port](#use-new-port)
 - [CORS Settings](#cors-settings)
-- [Allowed Hosts](#allowed-hosts)
+  * [Swagger (Optional)](#swagger--optional-)
+  * [Allowed Hosts](#allowed-hosts)
 - [Add a database](#add-a-database)
   * [Install Packages](#install-packages)
   * [Connection](#connection)
@@ -64,7 +62,6 @@ After this project is created, move the contents of your project to your reposit
   - Controllers
   - Properties
   .appsettings.json
-  ...
   ...
 ```
 ## Choose port
