@@ -2,11 +2,11 @@
 
 |  Accounts                | Account          |
 |--------------------------|----------------- |
-| Gmail                    | fipost@gmail.com |
-| Github                   | fipost@gmail.com |
-| Docker Hub               | fipost@gmail.com |
-| Wordpress / Gravatar     | fipost@gmail.com |
-| Sendgrid (?)             | fipost@gmail.com |
-| TransIP                  | fipost@gmail.com |
+| Gmail                    | Mail             |
+| Github                   | Managing organisations |
+| Docker Hub               | Managing images |
+| Wordpress / Gravatar     | Gravatar Profile Image |
+| Sendgrid (?)             | Email service |
+| TransIP                  | DNS and Domains |
 
 
