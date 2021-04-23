@@ -26,18 +26,19 @@ Go to the [organisation](https://github.com/FIPost/) and create a new repo in [k
 
 Example: `tree-service`
 
-### License
+#### Step 1
 Add a `gnu v3` license.
 
-### README
+#### Step 2
 Add a `README.md`
 
-### Gitignore
+#### Step 3
 Go to `www.gitignore.io` and type:
 - macOS
 - VisualStudio
 - Intellij
 
+#### Step 4
 Next click `create` and copy the contents of the file.
 Paste these contents in the `.gitignore` of your repository.
 
@@ -71,7 +72,6 @@ Go to our [wiki](https://github.com/FIPost/docs/wiki/wiki) to check which ports 
 Example:
 <br/>
 - If the last microservice uses `5030` use `5031` and update the documentation in the wiki.l  
-
 
 ## Docker
 Create a new file named Dockerfile. This will be used in production.
