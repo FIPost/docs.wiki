@@ -128,45 +128,7 @@ COPY --from=publish /app/publish .
 ENTRYPOINT ["dotnet", "tree-service.dll"]
 ```
 
-## Docker Compose
-Create a new file named `docker-compose.yml`.
-- Note: 
-  - Replace `tree-service` with your own service name
-  - Replace the port number with your own port number.
 
-```DockerFile
-version: "3.9"
-services:
-    pkg:
-        build: 
-            context: .
-            dockerfile: Dockerfile.local
-        container_name: tree-service
-        ports:
-            - "0.0.0.0:5002:5002"
-        depends_on:
-            - db
-        networks: 
-            - ipost-network
-    db:
-        image: "mcr.microsoft.com/mssql/server"
-        volumes:
-          - sqlvolume:/var/opt/mssql
-
-        environment:
-            SA_PASSWORD: "Your_password123"
-            ACCEPT_EULA: "Y"
-        ports:
-            - "0.0.0.0:1434:1433"
-        networks: 
-            - ipost-network
-volumes:
-  sqlvolume:
-
-networks:
-    ipost-network:
-        external: true
-```
 
 ## Use new port
 Go to `Program.cs` and change the port to your port number.
@@ -211,3 +173,97 @@ In the method `Configure()` add this line above `app.useRouting()`
  app.UseCors(MyAllowSpecificOrigins);
 ```
 
+## Allowed Hosts
+[Needs implementation]
+
+## Add a database
+If you don't need a database you can skip this step.
+
+### Install Packages
+- Microsoft.EntityFrameworkCore
+- Microsoft.EntityFrameworkCore.SqlServer
+- Microsoft.EntityFrameworkCore.Tools
+
+### Connection
+Add connection string in the root of `appsettings.Development.json`
+```zsh
+{
+  "AllowedHosts": "*",
+  "ConnectionString": "Server=db;Database=tree_db;User=sa;Password=Your_password123;",
+  ...
+}
+```
+
+And add the connection string in `appsettings.json`, but leave this one empty. This empty string will be replaced in the release pipeline.
+```zsh
+{
+  "AllowedHosts": "*",
+  "ConnectionString": "Server=db;Database=main;User=sa;Password=Your_password123;",
+   ...
+}
+```
+
+<br/>
+
+### Use the connection
+In `Startup.cs` replace `TreeContext` with your own context.
+
+```csharp
+public void ConfigureServices(IServiceCollection services) 
+{
+    var connection = Configuration.GetValue<string>("ConnectionString"); // Add this line
+    services.AddDbContext<TreeContext>(
+          options => options.UseSqlServer(connection)); // Add this line; this registers the TreeContext Dependency
+...
+```
+
+Inject `YourContext` dependency in the constructor and migrate the database.
+```zsh
+public void Configure(IApplicationBuilder app, IWebHostEnvironment env, TreeContext context) 
+{
+    context.Database.Migrate();
+...
+```
+
+### Docker Compose
+Create a new file named `docker-compose.yml`.
+- Note: 
+  - Replace `tree-service` with your own service name
+  - Replace the port number with your own port number.
+
+```DockerFile
+version: "3.9"
+services:
+    pkg:
+        build: 
+            context: .
+            dockerfile: Dockerfile.local
+        container_name: tree-service
+        ports:
+            - "0.0.0.0:5002:5002"
+        depends_on:
+            - db
+        networks: 
+            - ipost-network
+    db:
+        image: "mcr.microsoft.com/mssql/server"
+        volumes:
+          - sqlvolume:/var/opt/mssql
+
+        environment:
+            SA_PASSWORD: "Your_password123"
+            ACCEPT_EULA: "Y"
+        ports:
+            - "0.0.0.0:1433:1433"
+        networks: 
+            - ipost-network
+volumes:
+  sqlvolume:
+
+networks:
+    ipost-network:
+        external: true
+```
+
+### Done
+Congratulations you are finished!🚀🚀
