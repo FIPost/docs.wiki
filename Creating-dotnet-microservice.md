@@ -163,7 +163,7 @@ networks:
 ```
 
 ### Use new port
-Go to `Startup.cs` and change the port to your port number.
+Go to `Program.cs` and change the port to your port number.
 
 Example:
 ```csharp
@@ -179,4 +179,29 @@ public static IHostBuilder CreateHostBuilder(string[] args) =>
 
 ### CORS Settings
 
+In `Startup.cs` add this line.
+
+```csharp
+readonly string MyAllowSpecificOrigins = "_myAllowSpecificOrigins";
+```
+
+In `ConfigureServices()` add
+```csharp
+services.AddCors(options =>
+            {
+                options.AddPolicy(name: MyAllowSpecificOrigins,
+                      builder =>
+                      {
+                          builder.WithOrigins("*")
+                          .AllowAnyHeader()
+                          .AllowAnyMethod()
+                          .AllowAnyOrigin();
+                      });
+            });
+```
+
+In the method `Configure()` add this line above `app.useRouting()`
+```csharp
+ app.UseCors(MyAllowSpecificOrigins);
+```
 
