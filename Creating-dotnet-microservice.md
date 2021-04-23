@@ -9,9 +9,15 @@ For consistency the process of creating new microservices is streamlined in this
   * [Pull repo](#pull-repo)
 - [Choose port](#choose-port)
 - [Docker](#docker)
-- [Docker Compose](#docker-compose)
 - [Use new port](#use-new-port)
 - [CORS Settings](#cors-settings)
+- [Allowed Hosts](#allowed-hosts)
+- [Add a database](#add-a-database)
+  * [Install Packages](#install-packages)
+  * [Connection](#connection)
+  * [Use the connection](#use-the-connection)
+  * [Docker Compose](#docker-compose)
+  * [Done](#done)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
