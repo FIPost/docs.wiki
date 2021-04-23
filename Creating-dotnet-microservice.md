@@ -111,3 +111,40 @@ WORKDIR /app
 COPY --from=publish /app/publish .
 ENTRYPOINT ["dotnet", "tree-service.dll"]
 ```
+
+## Docker Compose
+Create a new file named `docker-compose.yml`.
+
+```DockerFile
+version: "3.9"
+services:
+    pkg:
+        build: 
+            context: .
+            dockerfile: Dockerfile.local
+        container_name: tree-service
+        ports:
+            - "0.0.0.0:5002:5002"
+        depends_on:
+            - db
+        networks: 
+            - ipost-network
+    db:
+        image: "mcr.microsoft.com/mssql/server"
+        volumes:
+          - sqlvolume:/var/opt/mssql
+
+        environment:
+            SA_PASSWORD: "Your_password123"
+            ACCEPT_EULA: "Y"
+        ports:
+            - "0.0.0.0:1434:1433"
+        networks: 
+            - ipost-network
+volumes:
+  sqlvolume:
+
+networks:
+    ipost-network:
+        external: true
+```
