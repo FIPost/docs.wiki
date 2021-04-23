@@ -54,8 +54,14 @@ After this project is created, move the contents of your project to your reposit
   ...
   ...
 ```
+## Choose port
+Go to our [wiki](https://github.com/FIPost/docs/wiki/wiki) to check which ports are not in use and choose the number following the one of the last microservice. <br/>
+Example:
+<br/>
+- If the last microservice uses `5030` use `5031` and update the documentation in the wiki.l  
 
-# Docker
+
+## Docker
 Create a new file named Dockerfile. This will be used in production.
 - Note: Replace `tree-service` with your own service name
 
@@ -148,3 +154,6 @@ networks:
     ipost-network:
         external: true
 ```
+
+### Set port
+
