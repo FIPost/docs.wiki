@@ -1,4 +1,3 @@
-# Creating a .NET microservice
 For consistency to process of creating new microservices is streamlined in this protocol.
 
 ## Steps
