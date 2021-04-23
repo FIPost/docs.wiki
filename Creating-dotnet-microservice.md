@@ -56,7 +56,7 @@ After this project is created, move the contents of your project to your reposit
 ```
 
 # Docker
-Create a new file named Dockerfile
+Create a new file named Dockerfile. This will be used in production.
 - Note: Replace `tree-service` with your own service name
 
 ```Dockerfile
@@ -84,3 +84,30 @@ COPY --from=publish /app/publish .
 ENTRYPOINT ["dotnet", "tree-service.dll"]
 ```
 
+Next create a file named `Dockerfile.local`. This will be used in development.
+- Note: Replace `tree-service` with your own service name
+
+```Dockerfile
+FROM mcr.microsoft.com/dotnet/aspnet:3.1 AS base
+WORKDIR /app
+EXPOSE 5002
+
+FROM mcr.microsoft.com/dotnet/sdk:3.1 AS build
+ENV ASPNETCORE_ENVIRONMENT="Development"
+ENV ENVIRONMENT="Development"
+
+WORKDIR /src
+COPY ["tree-service.csproj", "."]
+RUN dotnet restore "./tree-service.csproj"
+COPY . .
+WORKDIR "/src/."
+RUN dotnet build "tree-service.csproj" -c Release -o /app/build
+
+FROM build AS publish
+RUN dotnet publish "tree-service.csproj" -c Release -o /app/publish
+
+FROM base AS final
+WORKDIR /app
+COPY --from=publish /app/publish .
+ENTRYPOINT ["dotnet", "tree-service.dll"]
+```
