@@ -1,15 +1,20 @@
-For consistency to process of creating new microservices is streamlined in this protocol.
+For consistency the process of creating new microservices is streamlined in this protocol.
 
-## Steps
-1. New repository
-2. Create a project
-3. Database
-4. Swagger
-5. Appsettings
-6. Docker
-7. Pipeline
+# Table of Contents
+- [Repo](#repo)
+    + [License](#license)
+    + [README](#readme)
+    + [Gitignore](#gitignore)
+  * [Pull repo](#pull-repo)
+- [Choose port](#choose-port)
+- [Docker](#docker)
+- [Docker Compose](#docker-compose)
+  * [Use new port](#use-new-port)
+  * [CORS Settings](#cors-settings)
 
-### Repo
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+## Repo
 Go to the [organisation](https://github.com/FIPost/) and create a new repo in [kebab-case](https://chaseadams.io/posts/most-common-programming-case-types/).
 
 Example: `tree-service`
