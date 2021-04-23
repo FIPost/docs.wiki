@@ -29,12 +29,58 @@ Go to `www.gitignore.io` and type:
 Next click `create` and copy the contents of the file.
 Paste these contents in the `.gitignore` of your repository.
 
-
 ### Pull repo
+Pull the repository in with your favourite git tool (ie. Git Bash, Git kraken, Github Desktop)
 
+Create a new ASP .NET Core Web API project and name this project the same as your repository.
 
+Choose the options:
+|  Option                                | Value       |
+|----------------------------------------|-------------|
+| Solution and project in same directory | Yes         |
+| Authentication Type                    | No.         |
+| Target Framework                       | CORE 3.1    |
+| Configure for HTTPS                    | No          |
+| Enable for Docker                      | No          |
 
-- Swagger: index.html
-- Dockerfile
-- Dockerfile.local
-- appsettings: 
+After this project is created, move the contents of your project to your repository root.
+```
+- tree-service\
+  .gitignore
+  README.md
+  - Controllers
+  - Properties
+  .appsettings.json
+  ...
+  ...
+```
+
+# Docker
+Create a new file named Dockerfile
+- Note: Replace `tree-service` with your own service name
+
+```Dockerfile
+FROM mcr.microsoft.com/dotnet/aspnet:3.1 AS base
+WORKDIR /app
+EXPOSE 5002
+
+FROM mcr.microsoft.com/dotnet/sdk:3.1 AS build
+ENV ASPNETCORE_ENVIRONMENT="Production"
+ENV ENVIRONMENT="Production"
+
+WORKDIR /src
+COPY ["tree-service.csproj", "."]
+RUN dotnet restore "./tree-service.csproj"
+COPY . .
+WORKDIR "/src/."
+RUN dotnet build "tree-service.csproj" -c Release -o /app/build
+
+FROM build AS publish
+RUN dotnet publish "tree-service.csproj" -c Release -o /app/publish
+
+FROM base AS final
+WORKDIR /app
+COPY --from=publish /app/publish .
+ENTRYPOINT ["dotnet", "tree-service.dll"]
+```
+
