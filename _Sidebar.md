@@ -4,10 +4,10 @@
 * [Home](https://github.com/FIPost/docs/wiki/Home)
 * [Account & Organisations](https://github.com/FIPost/docs/wiki/accounts)
 * [Getting Started](https://github.com/FIPost/docs/wiki/wiki/Getting-Started)
-* [Used Ports](https://github.com/FIPost/docs/wiki/wiki/Ports)
 
 ### Technical Documentation
 * [Software Architecture](https://github.com/FIPost/docs/wiki/wiki/Software-Architecture)
+  * [Used Ports](https://github.com/FIPost/docs/wiki/wiki/Ports)
   * [Package Service](https://github.com/FIPost/docs/wiki/Package-Service)
   * [Location Service](https://github.com/FIPost/docs/wiki/Location-Service)
   * [API Gateway](https://github.com/FIPost/docs/wiki/API-Gateway)
