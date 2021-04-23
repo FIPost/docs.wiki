@@ -2,7 +2,7 @@
 For consistency the process of creating new microservices is streamlined in this protocol.
 
 ### Table of Contents
-- [Repo](#repo)
+- [Github Repo](#github-repo)
   * [License](#license)
   * [README](#readme)
   * [Gitignore](#gitignore)
@@ -21,7 +21,7 @@ For consistency the process of creating new microservices is streamlined in this
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-## Repo
+## Github Repo
 Go to the [organisation](https://github.com/FIPost/) and create a new repo in [kebab-case](https://chaseadams.io/posts/most-common-programming-case-types/).
 
 Example: `tree-service`
@@ -178,8 +178,46 @@ In the method `Configure()` add this line above `app.useRouting()`
 ```csharp
  app.UseCors(MyAllowSpecificOrigins);
 ```
+### Swagger (Optional)
 
-## Allowed Hosts
+#### Step 1
+Add the following NuGet Package
+```zsh
+Swashbuckle.AspNetCore
+```
+
+#### Step 2
+Go to `Startup.cs`
+
+```csharp
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddSwaggerGen(); // Add this line.
+...
+```
+
+
+```csharp
+public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
+{
+     // Add these lines.
+     app.UseSwagger(c =>
+     {
+         c.SerializeAsV2 = true;
+     });
+
+     // Enable middleware to serve swagger-ui (HTML, JS, CSS, etc.),
+     // specifying the Swagger JSON endpoint.
+     app.UseSwaggerUI(c =>
+     {
+         c.SwaggerEndpoint("/swagger/v1/swagger.json", "personeel-service");
+         // Serve the swagger UI at the app's root
+         c.RoutePrefix = string.Empty;
+     });
+...
+```
+
+### Allowed Hosts
 [Needs implementation]
 
 ## Add a database
