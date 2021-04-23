@@ -1,16 +1,17 @@
+# Create a .NET Microservice
 For consistency the process of creating new microservices is streamlined in this protocol.
 
-# Table of Contents
+### Table of Contents
 - [Repo](#repo)
-    + [License](#license)
-    + [README](#readme)
-    + [Gitignore](#gitignore)
+  * [License](#license)
+  * [README](#readme)
+  * [Gitignore](#gitignore)
   * [Pull repo](#pull-repo)
 - [Choose port](#choose-port)
 - [Docker](#docker)
 - [Docker Compose](#docker-compose)
-  * [Use new port](#use-new-port)
-  * [CORS Settings](#cors-settings)
+- [Use new port](#use-new-port)
+- [CORS Settings](#cors-settings)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -19,13 +20,13 @@ Go to the [organisation](https://github.com/FIPost/) and create a new repo in [k
 
 Example: `tree-service`
 
-#### License
+### License
 Add a `gnu v3` license.
 
-#### README
+### README
 Add a `README.md`
 
-#### Gitignore
+### Gitignore
 Go to `www.gitignore.io` and type:
 - macOS
 - VisualStudio
@@ -167,7 +168,7 @@ networks:
         external: true
 ```
 
-### Use new port
+## Use new port
 Go to `Program.cs` and change the port to your port number.
 
 Example:
@@ -182,7 +183,7 @@ public static IHostBuilder CreateHostBuilder(string[] args) =>
                 });
 ```
 
-### CORS Settings
+## CORS Settings
 
 In `Startup.cs` add this line.
 
