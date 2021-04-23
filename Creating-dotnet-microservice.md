@@ -63,7 +63,9 @@ Example:
 
 ## Docker
 Create a new file named Dockerfile. This will be used in production.
-- Note: Replace `tree-service` with your own service name
+- Note: 
+  - Replace `tree-service` with your own service name.
+  - Replace the port number with your own port number.
 
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/aspnet:3.1 AS base
@@ -91,7 +93,9 @@ ENTRYPOINT ["dotnet", "tree-service.dll"]
 ```
 
 Next create a file named `Dockerfile.local`. This will be used in development.
-- Note: Replace `tree-service` with your own service name
+- Note: 
+  - Replace `tree-service` with your own service name
+  - Replace the port number with your own port number.
 
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/aspnet:3.1 AS base
@@ -120,6 +124,9 @@ ENTRYPOINT ["dotnet", "tree-service.dll"]
 
 ## Docker Compose
 Create a new file named `docker-compose.yml`.
+- Note: 
+  - Replace `tree-service` with your own service name
+  - Replace the port number with your own port number.
 
 ```DockerFile
 version: "3.9"
@@ -155,5 +162,21 @@ networks:
         external: true
 ```
 
-### Set port
+### Use new port
+Go to `Startup.cs` and change the port to your port number.
+
+Example:
+```csharp
+
+public static IHostBuilder CreateHostBuilder(string[] args) =>
+            Host.CreateDefaultBuilder(args)
+                .ConfigureWebHostDefaults(webBuilder =>
+                {
+                    webBuilder.UseStartup<Startup>()
+                    .UseUrls("http://*:5003"); //Add this line
+                });
+```
+
+### CORS Settings
+
 
