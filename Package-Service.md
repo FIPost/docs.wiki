@@ -6,17 +6,24 @@ Package service contains out of 2 domain objects: *Package* and *Ticket*.
 
 ## Interfaces
 
-**Package Interface**
+### Package
+
 | Naam			| Methode	| Endpoint	|
 |-----------------------|---------------|---------------|
+| AddPackage		| POST		| /		|
 | GetPackageById	| GET		| /{id}		|
 | GetAllPackages	| GET		| /		|
-| AddPackage		| POST		| /		|
 | UpdatePackage		| PUT		| /{id}		|
-| DeletePackage		| DELETE	| /{id}		|
 
+- AddPackage: Creates a new Package using data in the attached PackageRequest, returns the Package data in a PackageRepsonse.
+- GetAllPackages: Returns a collection of PackageResponses.
+- GetPackageById: Returns a PackageResponse with the corresponding Id.
+- UpdatePackage: Update the Package with the corresponding id with the data in the attached PackageRequest, returns a PackageResponse with the data of the updated Package;
 
-**Ticket Interface**
+### Ticket
+
 | Naam			| Methode	| Endpoint	|
 |-----------------------|---------------|---------------|
-| AddTicketToPackage	| POST		| /{packageId}	|
+| AddTicket		| POST		| /{packageId}	|
+
+- *AddTicket*: Creates a new ticket for the package with the corresponding Id.
