@@ -3,6 +3,7 @@
 ### Fontys Internal Post
 * [Home](https://github.com/FIPost/docs/wiki/Home)
 * [Account & Organisations](https://github.com/FIPost/docs/wiki/accounts)
+* [Stakeholders](https://github.com/FIPost/docs/wiki/Stakeholders)
 * [Getting Started](https://github.com/FIPost/docs/wiki/wiki/Getting-Started)
 
 ### Technical Documentation
