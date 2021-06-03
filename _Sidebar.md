@@ -6,7 +6,7 @@
 * [Getting Started](https://github.com/FIPost/docs/wiki/wiki/Getting-Started)
 
 ### Technical Documentation
-* [Software Architecture](https://github.com/FIPost/docs/wiki/wiki/Software-Architecture)
+* [Software Architecture](https://github.com/FIPost/docs/wiki/Application-Architecture)
   * [Used Ports](https://github.com/FIPost/docs/wiki/wiki/Ports)
   * [Package Service](https://github.com/FIPost/docs/wiki/Package-Service)
   * [Location Service](https://github.com/FIPost/docs/wiki/Location-Service)
