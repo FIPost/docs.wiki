@@ -1,4 +1,4 @@
-![Location Service Model]()
+![Location Service Model](https://github.com/FIPost/docs/blob/master/assets/Location-service-model.png)
 
 Location service consists out of 3 domain models: *Building*, *City*, and *Room*.
 1. A City is a place where a Building is settled.
