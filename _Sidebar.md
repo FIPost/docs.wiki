@@ -30,6 +30,7 @@
 * [Firewall Ubuntu](https://github.com/FIPost/docs/wiki/Firewall-Ubuntu)
 * [PfSense Firewall](https://github.com/FIPost/docs/wiki/Firewall-PfSense)
 * [Hosting](https://github.com/FIPost/docs/wiki/Hosting)
+* [Archiving Previous Deployments](https://github.com/FIPost/docs/wiki/Archiving-Deployments)
 
 ### How To
 * [Coding Guidelines](https://github.com/FIPost/docs/wiki/wiki/Coding-guidelines)
