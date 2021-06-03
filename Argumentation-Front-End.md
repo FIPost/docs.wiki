@@ -25,3 +25,18 @@
 ### Conclusie:
 
 Op basis van de criteria hebben we gekozen om het frontend framework op te zetten met Vue. Mede omdat het een lichtgewicht en gemakkelijk te gebruiken framework is waar veel leden van het team al enige kennis van bezitten. De documentatie en onderhoudbaarheid speelde een grote rol omdat later andere teams ook moeten leren om met dit framework om te gaan als het project wordt overgedragen. Vue is meestal iets minder geschikt voor grote projecten, waaronder reactivity, complexity en het feit dat het nog niet vaak wordt gebruikt in grote projecten en de support daarvoor dus nog niet helemaal bekend is. Vue is het beste te gebruiken als bij het javascript framework vooral de focus ligt op de UI. 
+
+# Frontend testen Sverre
+
+| Criteria	| Weight	| Selenium	| Cypress	| TestCafe	|
+|---------------|---------------|---------------|---------------|---------------|
+| Documentatie	| 8		| 6		| 9		| 8		|
+| Community	| 7		| 10		| 7		| 6		|
+| Ease of use	| 9		| 5		| 5		| 7		|
+| Team kennis	| 3		| 2		| 4		| 3		|
+| Integratie	| 5		| 8		| 8		| 8		|
+| Rapporten	| 6		| 6		| 6		| 7		|
+| Totaal	| 8		| 23,9		| 24,2		| 25,1		|
+
+> **Selenium:** (Editor, 2021), **Cypress:** (Editor, 2021), **TestCafe:** (Jayaraj, 2020)
+
