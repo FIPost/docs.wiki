@@ -1,0 +1,12 @@
+```zsh
+# Zsh, Bash or Git Bash for Windows
+
+mkdir ipost && cd ipost
+git clone https://github.com/FIPost/docs.git
+git clone https://github.com/FIPost/userservice.git
+git clone https://github.com/FIPost/personeelsservice.git
+git clone https://github.com/FIPost/locatieservice.git
+git clone https://github.com/FIPost/pakketservice.git
+git clone https://github.com/FIPost/ui.git
+git clone https://github.com/FIPost/track-and-trace-ui.git
+```
