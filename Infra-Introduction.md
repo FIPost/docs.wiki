@@ -1,5 +1,12 @@
-![Deployment Diagram]()
+![Deployment Diagram](https://github.com/FIPost/docs/blob/master/assets/deployment-diagram.png)
 
-Er zijn twee client nodes: een voor de client van het postsysteem en een voor track en trace.
-De API Gateway node handelt de communicatie tussen de clients en de microservices en exposed web-friendly REST endpoints aan de clients.
-6 verschillende microservices: Pakketservice, Track en Traceservice, en Locatieservice communiceren met een managed database (aparte containers in development, cloud solution in deployment). Personeelservice praat met de active directory van Fontys om contactgegevens op te halen via PCN-nummers van personeel. Userservice communiceert met Fontys authorisatie service om gebruikers in te laten loggen met hun werknemersaccount.
+There exist 2 client nodes: a post-system and a customer portal. the post-system is used by employees of Fontys to manage packages. the customer portal is used by customers to retrieve track-and-trace information about their packages.
+
+The API Gateway node acts the communication between the clients and the micro-services. The gateway does this by exposing web-friendly REST endpoints for the clients.
+
+There are currently 6 different micro-services planned for the system:
+- *Package Service*: storing and managing the state of packages.
+- *Location Service*: storing and managing the collection points.
+- *Mail Service*: Sending mails about package states of the customer.
+- *Employee Service*: Retrieve the Employee data from the active directory.
+- *User Service*: Handle authentication using Fontys AuthO API.
