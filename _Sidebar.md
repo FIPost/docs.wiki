@@ -14,6 +14,7 @@
   * [Mail Service](https://github.com/FIPost/docs/wiki/Mail-Service)
 * [Databases & Migration](https://github.com/FIPost/docs/wiki/Databases-&-Migration)
 * [Role Permissions](https://github.com/FIPost/docs/wiki/Role-Permissions)
+* [Argumentation Use of Technology](https://github.com/FIPost/docs/wiki/Argumentation-Use-of-Technology)
 
 ### Infrastructure
 * [Introduction](https://github.com/FIPost/docs/wiki/Infra-Introduction)
