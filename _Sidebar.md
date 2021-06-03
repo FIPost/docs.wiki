@@ -22,6 +22,7 @@
   * [Continuous Integration](https://github.com/FIPost/docs/wiki/Argumentation-CI)
   * [Containerisation](https://github.com/FIPost/docs/wiki/Argumentation-Containerisation)
   * [Code Quality](https://github.com/FIPost/docs/wiki/Argumentation-Code-Quality)
+* [Risk Analysis](https://github.com/FIPost/docs/wiki/Project-Risk-Analysis)
 
 ### Infrastructure
 * [Introduction](https://github.com/FIPost/docs/wiki/Infra-Introduction)
