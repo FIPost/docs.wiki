@@ -1,6 +1,8 @@
 # Getting started with Microk8s on ubuntu 20.04
 
-## 1 | Aliases
+## 1 Setup
+
+### Aliases
 MicroK8s uses a namespaced kubectl command to prevent conflicts with any existing installs of kubectl. If you don’t have an existing install, it is easier to add an alias (append to ~/.bash_aliases) like this:
 
 ```sh
@@ -11,30 +13,30 @@ alias kubectl='microk8s kubectl'
 source ~/.bash_aliases
 ```
 
-## 2 | Enable DNS
+### Enable DNS
 ```sh
 microk8s enable dns
 ```
 
-## 2 | Enable ingress
+### Enable ingress
 ```sh
 microk8s enable ingress
 ```
 
-## 3 | Add .yml
+### Add .yml
 Use your own ip address instead of `12.34.56.78`.
 
-Copy the files from this directory to the server.
+Copy the files from the latest [deployement config](https://github.com/FIPost/docs/tree/master/deployment) to the server.
 
 ```sh
 scp -r mydir/ipost ubuntu@12.34.56.78:/home/ubuntu/kube_config
 ```
 
-## 4 | Certbot
+## 4 Certbot
 Install Cerbot
 `https://certbot.eff.org/lets-encrypt/ubuntufocal-nginx`
 
-#### 4.4 Create cert.
+### Create cert.
 Change `*.fipost.nl` with your domain.
 
 ```sh
@@ -62,7 +64,7 @@ IMPORTANT NOTES:
  - If you like Certbot, please consider supporting our work by:
 ```
 
-### 4.6 Go to dir and copy to kube_config
+### Go to dir and copy to kube_config
 Create a directory named after your domain in `/home/ubuntu/kube_config/`.
 
 ```sh
@@ -83,14 +85,14 @@ sudo cp /etc/letsencrypt/live/fipost.nl/privkey.pem .
 sudo chmod a+r privkey.pem
 ```
 
-### 4.7 Create Kubernetes Secret
+### Create Kubernetes Secret
 ```sh
 kubectl create secret tls fipost2 \
   --cert=cert.pem \
   --key=privkey.pem
 ```
 
-## 5 | Finished
+## 5 Finished
 Run the final command to start the service.
 ```sh
 kubectl apply -f .
