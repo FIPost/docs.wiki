@@ -7,10 +7,10 @@
 
 ### Technical Documentation
 * [Software Architecture](https://github.com/FIPost/docs/wiki/Application-Architecture)
-  * [API Gateway](https://github.com/FIPost/docs/wiki/API-Gateway)
-  * [Package Service](https://github.com/FIPost/docs/wiki/Package-Service)
-  * [Location Service](https://github.com/FIPost/docs/wiki/Location-Service)
-  * [Mail Service](https://github.com/FIPost/docs/wiki/Mail-Service)
+ * [API Gateway](https://github.com/FIPost/docs/wiki/API-Gateway)
+ * [Package Service](https://github.com/FIPost/docs/wiki/Package-Service)
+ * [Location Service](https://github.com/FIPost/docs/wiki/Location-Service)
+ * [Mail Service](https://github.com/FIPost/docs/wiki/Mail-Service)
 * [Databases & Migration](https://github.com/FIPost/docs/wiki/Databases-&-Migration)
 * [Role Permissions](https://github.com/FIPost/docs/wiki/Role-Permissions)
 
