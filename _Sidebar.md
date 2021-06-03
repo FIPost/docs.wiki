@@ -15,7 +15,7 @@
 * [Role Permissions](https://github.com/FIPost/docs/wiki/Role-Permissions)
 
 ### Infrastructure
-* [Introduction](https://github.com/FIPost/docs/wiki/wiki/Infra-Introduction)
+* [Introduction](https://github.com/FIPost/docs/wiki/Infra-Introduction)
 * [Fontys Virtual Machine](https://github.com/FIPost/docs/wiki/Fontys-Virtual-Machine)
 * [Kubernetes Deployment](https://github.com/FIPost/docs/wiki/Kubernetes-Deployment)
 * [Hosting](https://github.com/FIPost/docs/wiki/Hosting)
