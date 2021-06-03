@@ -1,4 +1,4 @@
-![Pakket Service Model]()
+![Pakket Service Model](https://github.com/FIPost/docs/blob/master/assets/package-service-model.png)
 
 Package service contains out of 2 domain objects: *Package* and *Ticket*.
 1. Package is an object with data of a real package.
