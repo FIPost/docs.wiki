@@ -18,7 +18,7 @@
 ### Infrastructure
 * [Introduction](https://github.com/FIPost/docs/wiki/Infra-Introduction)
 * [Fontys Virtual Machine](https://github.com/FIPost/docs/wiki/Fontys-Virtual-Machine)
-* [Kubernetes Deployment](https://github.com/FIPost/docs/wiki/Setting-up-Microk8s)
+* [Setting up Microk8s](https://github.com/FIPost/docs/wiki/Setting-up-Microk8s)
 * [Firewall Ubuntu](https://github.com/FIPost/docs/wiki/Firewall-Ubuntu)
 * [PfSense Firewall](https://github.com/FIPost/docs/wiki/Firewall-PfSense)
 * [Hosting](https://github.com/FIPost/docs/wiki/Hosting)
