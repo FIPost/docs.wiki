@@ -72,3 +72,8 @@ Iteration 3: 14 seconds
 Time requesting 3 Packages: 0 Minutes and 51 seconds
 
 ```
+
+
+docker build -t ui-build --build-arg VUE_APPURL=www.fipost.nl --build-arg VUE_APP_APIGATEWAY=gateway.fipost.nl .
+
+g
