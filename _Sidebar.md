@@ -38,4 +38,4 @@
 * [Creating a new .NET microservice](https://github.com/FIPost/docs/wiki/Creating-dotnet-microservice)
 
 ### Testing performance
-* [Integration Performance](https://github.com/FIPost/docs/wiki/wiki/Integration-Performance)
+* [Integration Performance](https://github.com/FIPost/docs/wiki/Integration-Performance)
