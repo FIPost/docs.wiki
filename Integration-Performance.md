@@ -2,8 +2,8 @@
 <b>Works in</b>:
 - Linux Bash terminal
 - Mac ZSH terminal
-- Git Bash Windows
-- Windows PowerShell
+- ~~Git Bash Windows~~
+- ~~Windows PowerShell~~
 - ~~Windows CMD~~
 
 Windows CMD
