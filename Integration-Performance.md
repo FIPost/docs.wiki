@@ -6,9 +6,7 @@
 - ~~Windows PowerShell~~
 - ~~Windows CMD~~
 
-Windows CMD
-
-### Shell Function
+### Test the response time of `GET` requests.
 Use this function by copy pasting this function in your shell.
 
 Arguments:
@@ -48,7 +46,29 @@ function LogPerformance () {
 }
 ```
 
-Example
+#### Example usage
 ```
 LogPerformance https://gateway.fipost.nl/api/packages 3
+```
+
+#### Example response
+```
+----------------------------
+
+
+Starting iterations...
+
+
+Iteration 0: 5 seconds
+
+Iteration 1: 12 seconds
+
+Iteration 2: 20 seconds
+
+Iteration 3: 14 seconds
+
+----------------------------
+
+Time requesting 3 Packages: 0 Minutes and 51 seconds
+
 ```
