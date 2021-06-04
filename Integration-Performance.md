@@ -12,7 +12,6 @@ Arguments:
 function LogPerformance () {
 #bin/bash
 
-  iterations=2
   total_timestamp_start=$(date +"%s")
 
   echo "----------------------------"
