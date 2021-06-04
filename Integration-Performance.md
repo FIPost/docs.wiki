@@ -1,19 +1,48 @@
 # Integration Performance
 
-### Retrieve packages
-Tests retrieving packages from production gateway. The gateway calls the employee-service, the package-service and the location-service; each with their own database.
+### Shell Function
+Use function by copying this in your shell.
+
+Function LogPerformance
+Arguments:
+- Argument $1: Endpoint : String
+- Argument $2: Iterations : Number
 
 ```sh
+function LogPerformance () {
 #bin/bash
 
-iterations=2
-timestamp_start=$(date +"%s")
-for i in {0..$iterations}
-do
-  curl https://gateway.fipost.nl/api/locations/rooms
-done
-timestamp_end=$(date +"%s")
+  iterations=2
+  total_timestamp_start=$(date +"%s")
 
-diff=$(($timestamp_start - $timestamp_end))
-echo Requesting $i packages took: $(($diff / 60)) Minutes and $((diff % 60)) seconds                         
+  echo "----------------------------"
+  echo ""
+  echo ""
+  echo Starting iterations...
+  echo ""
+  echo ""
+
+  for i in {0..$2}
+  do
+    req_timestamp_start=$(date +"%s")
+    curl -s $1> /dev/null
+    req_timestamp_end=$(date +"%s")
+    echo Iteration $i: $(($req_timestamp_end - $req_timestamp_start)) seconds
+    echo ""
+  done
+  total_timestamp_end=$(date +"%s")
+
+  echo "----------------------------"
+  echo ""
+
+  diff=$(($total_timestamp_end - $total_timestamp_start))
+  echo Time requesting $i Packages: $(($diff / 60)) Minutes and $((diff % 60)) seconds                         
+
+  echo ""
+}
+```
+
+Example
+```
+LogPerformance https://gateway.fipost.nl/api/packages 3
 ```
