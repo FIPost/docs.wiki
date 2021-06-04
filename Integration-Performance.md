@@ -1,9 +1,16 @@
 # Integration Performance
+<b>Works in</b>:
+- Linux Bash terminal
+- Mac ZSH terminal
+- Git Bash Windows
+- Windows PowerShell
+- ~~ Windows CMD ~~
+
+Windows CMD
 
 ### Shell Function
-Use function by copying this in your shell.
+Use this function by copy pasting this function in your shell.
 
-Function LogPerformance
 Arguments:
 - Argument $1: Endpoint : String
 - Argument $2: Iterations : Number
