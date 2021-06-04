@@ -4,7 +4,7 @@
 - Mac ZSH terminal
 - Git Bash Windows
 - Windows PowerShell
-- ~~ Windows CMD ~~
+- ~~Windows CMD~~
 
 Windows CMD
 
