@@ -40,7 +40,6 @@
 * [Archiving Previous Deployments](https://github.com/FIPost/docs/wiki/Archiving-Deployments)
 
 ### How To
-* [Coding Guidelines](https://github.com/FIPost/docs/wiki/Coding-guidelines)
 * [Creating a new .NET microservice](https://github.com/FIPost/docs/wiki/Creating-dotnet-microservice)
 
 ### Testing performance
