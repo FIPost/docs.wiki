@@ -1,3 +1,5 @@
+Clone all of our repositories and place them in a directory called `fipost`.
+
 ```zsh
 # Zsh, Bash or Git Bash for Windows
 
