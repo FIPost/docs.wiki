@@ -11,19 +11,13 @@ git clone https://github.com/FIPost/pakketservice.git
 git clone https://github.com/FIPost/ui.git
 ```
 
-Create the network.
+Create the `docker network`.
 ```sh
 docker network create ipost-network
 ```
 
-Run the powershell script.
+Run the Shell script. You can find the source code of our script [here](https://github.com/FIPost/docs/blob/master/scripts/up-build-all.sh)
 ```sh
 # bin/bash
 sh docs/scripts/up-build-all.sh
-```
-
-Run all our entire microservice architecture in `Docker`.
-```sh
-# Powershell
-No script yet.
 ```
