@@ -16,7 +16,7 @@ Create the `docker network`.
 docker network create ipost-network
 ```
 
-Run the Shell script. You can find the source code of our script [here](https://github.com/FIPost/docs/blob/master/scripts/up-build-all.sh)
+Run the Shell script. You can find the source code of our script [here].(https://github.com/FIPost/docs/blob/master/scripts/up-build-all.sh)
 ```sh
 # bin/bash
 sh docs/scripts/up-build-all.sh
