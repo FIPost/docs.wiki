@@ -16,6 +16,7 @@ Create the network.
 docker network create ipost-network
 ```
 
+Run the powershell script.
 ```sh
 # bin/bash
 sh docs/scripts/up-build-all.sh
