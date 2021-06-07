@@ -11,6 +11,11 @@ git clone https://github.com/FIPost/pakketservice.git
 git clone https://github.com/FIPost/ui.git
 ```
 
+Create the network.
+```sh
+docker network create ipost-network
+```
+
 ```sh
 # bin/bash
 sh docs/scripts/up-build-all.sh
