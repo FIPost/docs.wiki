@@ -10,7 +10,6 @@ git clone https://github.com/FIPost/pakketservice.git
 git clone https://github.com/FIPost/ui.git
 git clone https://github.com/FIPost/api-gateway.git
 git clone https://github.com/FIPost/personeel-service.git
-
 ```
 
 Create the `docker network`.
