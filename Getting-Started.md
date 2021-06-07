@@ -1,7 +1,7 @@
 ```zsh
 # Zsh, Bash or Git Bash for Windows
 
-mkdir ipost && cd ipost
+mkdir fipost && cd fipost
 git clone https://github.com/FIPost/docs.git
 git clone https://github.com/FIPost/userservice.git
 git clone https://github.com/FIPost/personeelsservice.git
