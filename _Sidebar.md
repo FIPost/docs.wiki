@@ -24,6 +24,11 @@
   * [Code Quality](https://github.com/FIPost/docs/wiki/Argumentation-Code-Quality)
 * [Risk Analysis](https://github.com/FIPost/docs/wiki/Project-Risk-Analysis)
 
+### CI / CD
+* [.NET](https://github.com/FIPost/docs/wiki/.NET)
+* [Node](https://github.com/FIPost/docs/wiki/Node)
+* [Azure Funtion](https://github.com/FIPost/docs/wiki/Azure-Function)
+
 ### Infrastructure
 * [Introduction](https://github.com/FIPost/docs/wiki/Infra-Introduction)
 * [Fontys Virtual Machine](https://github.com/FIPost/docs/wiki/Fontys-Virtual-Machine)
