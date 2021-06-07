@@ -13,7 +13,6 @@ git clone https://github.com/FIPost/ui.git
 git clone https://github.com/FIPost/track-and-trace-ui.git
 ```
 
-Run our entire microservice architecture in locally in `Docker`.
 ```sh
 # bin/bash
 sh docs/scripts/up-build-all.sh
