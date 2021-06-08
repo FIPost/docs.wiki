@@ -1,5 +1,5 @@
 # GitHub Actions
-GitHub Actions can automate software workflows using a .yml format. It can be used to build, test and deploy applications. Our CI/CD for .NET applications is divided into three parts:
+GitHub Actions can automate software workflows using a .yml format. It can be used to build, test and deploy applications. Our CI/CD for Node applications is divided into two parts:
 1. Building the application
 2. Deploying to Docker Hub
 
