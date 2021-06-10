@@ -21,13 +21,12 @@ Anyhow we need a connectionstring.
 
 If you don't use your own then do the following.
 ```sh
-docker run -d -p 1433:1433 mcr.microsoft.com/mssql/server
-```
+docker run -d -p 1433:1433 --name local_kube_db mcr.microsoft.com/mssql/server```
 
 
 The connectionstring will be 
 ```
-Server=http://192.168.1.72:1433;Database=db_name;User=sa;Password=Your_password123;
+Server=http://192.168.1.74:1433;Database=db_name;User=sa;Password=Your_password123;
 ```
 
 
@@ -50,20 +49,44 @@ Set the following values based on your IP.
 ```
 
 Build the image with build-arg `BUILD_ENV` as defined in the Dockerfile.
-Set this variable to `LocalKubernetes` to use `appsettings.k8s.json`.
+Set this variable to `k8s` to use `appsettings.k8s.json`.
 ```sh
 docker build -t gateway --build-arg BUILD_ENV=k8s .
 ```
 
 ### Build the others
-
-
 #### Pakketservice
-```
 Copy and paste `appsettings.json and rename it to appsettings.k8s.json`
 
 Set the following values based on your IP.
 ```json
-"ConnectionString": "Server=http://192.168.1.72:1433;Database=pakket_db;User=sa;Password=Your_password123;"
+"ConnectionString": "Server=http://192.168.1.74:1433;Database=pakket_db;User=sa;Password=Your_password123;"
 ```
+
+Build the image with build-arg `BUILD_ENV` as defined in the Dockerfile.
+Set this variable to `k8s` to use `appsettings.k8s.json`.
+```sh
+docker build -t pakketsvc --build-arg BUILD_ENV=k8s .
+```
+
+#### Locationservice
+Copy and paste `appsettings.json and rename it to appsettings.k8s.json`
+
+Set the following values based on your IP.
+```json
+"ConnectionString": "Server=http://192.168.1.74:1433;Database=location_db;User=sa;Password=Your_password123;"
+```
+
+Build the image with build-arg `BUILD_ENV` as defined in the Dockerfile.
+Set this variable to `k8s` to use `appsettings.k8s.json`.
+```sh
+docker build -t locationsvc --build-arg BUILD_ENV=k8s .
+```
+
+#### Personeelservice
+```sh
+docker build -t personeelsvc .
+```
+
+
 
