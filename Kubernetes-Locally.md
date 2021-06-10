@@ -21,14 +21,15 @@ Anyhow we need a connectionstring.
 
 If you don't use your own then do the following.
 ```sh
-docker run -d -p 1433:1433 --name local_kube_db mcr.microsoft.com/mssql/server```
-
+docker run -p 1433:1433 --name local_kube_db mcr.microsoft.com/mssql/server 
+```
 
 The connectionstring will be 
 ```
 Server=http://192.168.1.74:1433;Database=db_name;User=sa;Password=Your_password123;
 ```
 
+[Source](https://hub.docker.com/_/microsoft-mssql-server)
 
 ### Build the UI
 ```sh
