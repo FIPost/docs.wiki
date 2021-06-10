@@ -19,6 +19,12 @@ sudo usermod -a -G microk8s ubuntu
 sudo chown -f -R ubuntu ~/.kube
 ```
 
+You need to and login again to apply the changes.
+```sh
+exit
+```
+
+
 ### Enable DNS
 ```sh
 microk8s enable dns
