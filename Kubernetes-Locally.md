@@ -24,9 +24,9 @@ docker run -p 8080:80 --name ui-app ui
 ```
 
 ### Build the gateway
-Copy and paste `appsettings.json and rename it to appsettings.LocalKubernetes.json`
+Copy and paste `appsettings.json and rename it to appsettings.k8s.json`
 
-Set the following values.
+Set the following values based on your IP.
 ```json
 "PackageApiUrl": "http://192.168.1.74:5001",
 "LocationApiUrl": "http://192.168.1.74:5002",
@@ -34,12 +34,10 @@ Set the following values.
 ```
 
 Build the image with build-arg `BUILD_ENV` as defined in the Dockerfile.
-Set this variable to `LocalKubernetes` to use `appsettings.LocalKubernetes.json`.
+Set this variable to `LocalKubernetes` to use `appsettings.k8s.json`.
 ```sh
-docker build -t gateway --build-arg BUILD_ENV=LocalKubernetes
-
+docker build -t gateway --build-arg BUILD_ENV=k8s .
 ```
-
 
 ### Build the others
 
