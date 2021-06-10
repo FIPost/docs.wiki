@@ -37,6 +37,7 @@
 * [Firewall Ubuntu](https://github.com/FIPost/docs/wiki/Firewall-Ubuntu)
 * [PfSense Firewall](https://github.com/FIPost/docs/wiki/Firewall-PfSense)
 * [Hosting](https://github.com/FIPost/docs/wiki/Hosting)
+* [Use Domain on Linux](https://github.com/FIPost/docs/wiki/Use-domain-on-Linux)
 * [Archiving Previous Deployments](https://github.com/FIPost/docs/wiki/Archiving-Deployments)
 
 ### How To
