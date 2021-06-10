@@ -86,5 +86,12 @@ docker build -t locationsvc --build-arg BUILD_ENV=k8s .
 docker build -t personeelsvc .
 ```
 
+## Run it
+Go to `/docs/deployments/local` and run 
+```sh
+kubectl apply -f .
+```
+<br/><br/>
+FIPost should now be available on 192.168.1.74:30080 (your ip might differ)!
 
 
