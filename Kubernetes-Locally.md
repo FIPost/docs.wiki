@@ -41,9 +41,9 @@ Copy and paste `appsettings.json` and rename it to `appsettings.k8s.json`
 
 Set the following values based on your IP.
 ```json
-  "PackageApiUrl": "192.168.1.74:30001",
-  "LocationApiUrl": "192.168.1.74:30002",
-  "PersonApiUrl": "192.168.1.74:30003"
+  "PackageApiUrl": "http://192.168.1.74:30001",
+  "LocationApiUrl": "http://192.168.1.74:30002",
+  "PersonApiUrl": "http://192.168.1.74:30003"
 ```
 
 Build the image with build-arg `BUILD_ENV` as defined in the Dockerfile.
