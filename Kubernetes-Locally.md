@@ -37,7 +37,7 @@ docker build -t ui --build-arg APP_URL=http://192.168.1.74 --build-arg GATEWAY_U
 ```
 
 ### Build the gateway
-Copy and paste `appsettings.json' and rename it to `appsettings.k8s.json`
+Copy and paste `appsettings.json` and rename it to `appsettings.k8s.json`
 
 Set the following values based on your IP.
 ```json
