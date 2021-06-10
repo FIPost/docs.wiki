@@ -15,6 +15,22 @@ For this example we'll use `http://192.168.1.74` as an example, but
 you will have to change this value with your IP.
 
 
+### Database
+We can use an external cloud database or we can spin one up in Docker.
+Anyhow we need a connectionstring. 
+
+If you don't use your own then do the following.
+```sh
+docker run -d -p 1433:1433 mcr.microsoft.com/mssql/server
+```
+
+
+The connectionstring will be 
+```
+Server=http://192.168.1.72:1433;Database=db_name;User=sa;Password=Your_password123;
+```
+
+
 ### Build the UI
 ```sh
 docker build -t ui --build-arg VUE_APPURL=http://192.168.1.74 --build-arg VUE_APP_APIGATEWAY=http://192.168.1.74:8123 .
@@ -41,4 +57,13 @@ docker build -t gateway --build-arg BUILD_ENV=k8s .
 
 ### Build the others
 
+
+#### Pakketservice
+```
+Copy and paste `appsettings.json and rename it to appsettings.k8s.json`
+
+Set the following values based on your IP.
+```json
+"ConnectionString": "Server=http://192.168.1.72:1433;Database=pakket_db;User=sa;Password=Your_password123;"
+```
 
