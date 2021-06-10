@@ -33,7 +33,7 @@ Server=http://192.168.1.74:1433;Database=db_name;User=sa;Password=Your_password1
 
 ### Build the UI
 ```sh
-docker build -t ui --build-arg VUE_APPURL=http://192.168.1.74 --build-arg VUE_APP_APIGATEWAY=http://192.168.1.74:38123 .
+docker build -t ui --build-arg APP_URL=http://192.168.1.74 --build-arg GATEWAY_URL=http://192.168.1.74:30010 .
 ```
 
 ### Build the gateway
