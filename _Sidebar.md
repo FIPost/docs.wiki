@@ -40,7 +40,6 @@
 * [Archiving Previous Deployments](https://github.com/FIPost/docs/wiki/Archiving-Deployments)
 
 ### How To
-* [Creating a new .NET microservice](https://github.com/FIPost/docs/wiki/Creating-dotnet-microservice)
-
-### Testing performance
-* [Integration Performance](https://github.com/FIPost/docs/wiki/Integration-Performance)
+* [Create a new .NET microservice](https://github.com/FIPost/docs/wiki/Creating-dotnet-microservice)
+* [Run Kubernetes Locally](https://github.com/FIPost/docs/wiki/Kubernetes-Locally)
+* [Test Performance](https://github.com/FIPost/docs/wiki/Integration-Performance)
