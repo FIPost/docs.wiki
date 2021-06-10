@@ -33,20 +33,17 @@ Server=http://192.168.1.74:1433;Database=db_name;User=sa;Password=Your_password1
 
 ### Build the UI
 ```sh
-docker build -t ui --build-arg VUE_APPURL=http://192.168.1.74 --build-arg VUE_APP_APIGATEWAY=http://192.168.1.74:8123 .
-```
-```sh
-docker run -p 8080:80 --name ui-app ui
+docker build -t ui --build-arg VUE_APPURL=http://192.168.1.74 --build-arg VUE_APP_APIGATEWAY=http://192.168.1.74:38123 .
 ```
 
 ### Build the gateway
-Copy and paste `appsettings.json and rename it to appsettings.k8s.json`
+Copy and paste `appsettings.json' and rename it to `appsettings.k8s.json`
 
 Set the following values based on your IP.
 ```json
-"PackageApiUrl": "http://192.168.1.74:5001",
-"LocationApiUrl": "http://192.168.1.74:5002",
-"PersonApiUrl": "http://192.168.1.74:5003"
+  "PackageApiUrl": "192.168.1.74:30001",
+  "LocationApiUrl": "192.168.1.74:30002",
+  "PersonApiUrl": "192.168.1.74:30003"
 ```
 
 Build the image with build-arg `BUILD_ENV` as defined in the Dockerfile.
