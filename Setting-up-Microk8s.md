@@ -11,6 +11,7 @@ alias kubectl='microk8s kubectl'
 
 ```sh
 source ~/.bash_aliases
+source ~/.bashrc
 ```
 
 ### Set Microk8s permissions
