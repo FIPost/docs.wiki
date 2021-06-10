@@ -13,6 +13,12 @@ alias kubectl='microk8s kubectl'
 source ~/.bash_aliases
 ```
 
+### Set Microk8s permissions
+```sh
+sudo usermod -a -G microk8s ubuntu
+sudo chown -f -R ubuntu ~/.kube
+```
+
 ### Enable DNS
 ```sh
 microk8s enable dns
